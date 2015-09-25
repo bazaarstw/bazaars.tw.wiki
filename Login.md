@@ -1,12 +1,14 @@
 ### login_webLogin
 
+AJAX 登入
+
 `POST /ctrl/Controller.php`
 
 **Parameters**
 
 | Name | Type | Description|
 | ------------- | ------------- | ------------- |
-| act | string | |
+| act | string | login_webLogin |
 | account | string | |
 | passwd | string | |
 
