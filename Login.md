@@ -16,7 +16,7 @@
 {
   "act": "login_webLogin",
   "account": "foo@example.com",
-  "passwd": "bar",
+  "passwd": "bar"
 }
 ```
 
