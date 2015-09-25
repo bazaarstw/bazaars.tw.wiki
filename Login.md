@@ -1,13 +1,12 @@
-Login
-========
+# Login
 
-login_webLogin
-------------
+### login_webLogin
 
 `POST /ctrl/Controller.php`
 
 Parameters
 | Name | Type | Description|
+| ------------- | ------------- | ------------- |
 | act | string | |
 | account | string | |
 | passwd | string | |
