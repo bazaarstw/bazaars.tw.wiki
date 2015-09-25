@@ -1,6 +1,4 @@
-### Login
-
-**login_webLogin**
+### login_webLogin
 
 `POST /ctrl/Controller.php`
 
@@ -13,6 +11,7 @@ Parameters
 | passwd | string | |
 
 Example
+
 ```json
 {
   "act": "login_webLogin",
@@ -20,6 +19,8 @@ Example
   "passwd": "bar",
 }
 ```
+
+Response
 
 ```json
 {
