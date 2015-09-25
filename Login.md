@@ -2,7 +2,7 @@
 
 `POST /ctrl/Controller.php`
 
-Parameters
+**Parameters**
 
 | Name | Type | Description|
 | ------------- | ------------- | ------------- |
@@ -10,7 +10,7 @@ Parameters
 | account | string | |
 | passwd | string | |
 
-Example
+**Example**
 
 ```json
 {
@@ -20,7 +20,7 @@ Example
 }
 ```
 
-Response
+**Response**
 
 ```json
 {
