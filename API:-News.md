@@ -1,0 +1,2 @@
+news_getLimitData
+limitCnt: 5
