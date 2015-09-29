@@ -1,1 +1,3 @@
 area_getListCity
+area_getListTown
+cityId=6
