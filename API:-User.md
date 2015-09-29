@@ -1,4 +1,4 @@
-### Get user info
+### 取得登入使用者資訊
 
 `POST /ctrl/Controller.php`
 
