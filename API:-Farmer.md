@@ -79,8 +79,6 @@
 ```json
 {
   "act": "farmer_getDetail",
-  "farmerId": 1,
-  "pageNumber": 10,
   "classId": 7
 }
 ```
