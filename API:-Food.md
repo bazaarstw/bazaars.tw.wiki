@@ -4,12 +4,12 @@
 
 **Parameters**
 
-| Name | Type | Description|
-| ------------- | ------------- | ------------- |
-| act | string | food_getClassList |
-| page | integer | |
-| pageNumber | integer | |
-| parentId | integer | 0=第一層總表，1=農產, 2=漁產, 3=畜產 |
+| Name | Type | Required |Description|
+| ------------- | ------------- | ------------- | ------------- |
+| act | string | v | food_getClassList |
+| page | integer | v | |
+| pageNumber | integer | v | |
+| parentId | integer | v | 0=第一層總表，1=農產, 2=漁產, 3=畜產 |
 | title | | （未完成） |
 | city | | （未完成） |
 | town | | （未完成） |
@@ -62,17 +62,17 @@
 }
 ```
 
-### 取得食材分類
+### 取得分類食材
 
 
 `POST /ctrl/Controller.php`
 
 **Parameters**
 
-| Name | Type | Description|
-| ------------- | ------------- | ------------- |
-| act | string | food_getListItem |
-| classId | integer | 食材分類 ID |
+| Name | Type | Required | Description|
+| ------------- | ------------- | ------------- | ------------- |
+| act | string | v | food_getListItem |
+| classId | integer | v | 食材分類 ID |
 
 **Example**
 
