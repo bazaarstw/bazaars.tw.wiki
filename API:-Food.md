@@ -10,9 +10,9 @@
 | page | integer | |
 | pageNumber | integer | |
 | parentId | integer | 0=第一層總表，1=農產, 2=漁產, 3=畜產 |
-| title | | |
-| city | | |
-| town | | |
+| title | | （未完成） |
+| city | | （未完成） |
+| town | | （未完成） |
 
 **Example**
 
