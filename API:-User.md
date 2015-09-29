@@ -29,7 +29,7 @@
         "photo": "",
         "registerType": "Web",
         "updateDT": "2015-01-01 00:00:00",
-        "username": "XXX"
+        "username": "test"
     },
     "isLogin": true
 }
