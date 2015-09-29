@@ -1,6 +1,4 @@
-### login_webLogin
-
-AJAX 登入
+### AJAX 登入
 
 `POST /ctrl/Controller.php`
 
