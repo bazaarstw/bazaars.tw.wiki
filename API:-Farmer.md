@@ -4,15 +4,15 @@
 
 **Parameters**
 
-| Name | Type | Description|
-| ------------- | ------------- | ------------- |
-| act | string | food_getFarmerList |
-| page | integer | |
-| pageNumber | integer | |
-| classId | integer | 有在此食材分類的農夫 |
-| itemId | integer | 有種此食材的農夫（未完成） |
-| city | integer | （未完成） |
-| town | integer | （未完成） |
+| Name | Type | Required | Description|
+| ------------- | ------------- | ------------- | ------------- |
+| act | string | v | food_getFarmerList |
+| page | integer | v | |
+| pageNumber | integer | v | |
+| classId | integer | optional | 有在此食材分類的農夫 |
+| itemId | integer | optional | 有種此食材的農夫（未完成） |
+| city | integer | optional | （未完成） |
+| town | integer | optional | （未完成） |
 
 **Example**
 
@@ -69,10 +69,10 @@
 
 **Parameters**
 
-| Name | Type | Description|
-| ------------- | ------------- | ------------- |
-| act | string | farmer_getDetail |
-| farmerId | integer | |
+| Name | Type | Required | Description|
+| ------------- | ------------- | ------------- | ------------- |
+| act | string | v | farmer_getDetail |
+| farmerId | integer | v | |
 
 **Example**
 
