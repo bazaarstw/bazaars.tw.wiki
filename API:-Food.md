@@ -9,10 +9,10 @@
 | act | string | v | food_getClassList |
 | page | integer | v | |
 | pageNumber | integer | v | |
-| parentId | integer | v | 0=第一層總表，1=農產, 2=漁產, 3=畜產 |
-| title | | | （未完成） |
-| city | | | （未完成） |
-| town | | | （未完成） |
+| parentId | integer | optional | 0=第一層總表，1=農產, 2=漁產, 3=畜產 |
+| title | | optional | （未完成） |
+| city | | optional | （未完成） |
+| town | | optional | （未完成） |
 
 **Example**
 
