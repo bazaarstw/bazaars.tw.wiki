@@ -81,7 +81,7 @@
             "descKey": "phone",
             "descValue": "03-9321568",
             "storeDescId": "6",
-            "storeId": "3",
+            "storeId": "1",
             "updateDT": "2015-10-08 15:30:12"
         },
         {
@@ -90,7 +90,7 @@
             "descKey": "link",
             "descValue": "https://www.facebook.com/xingfu201409?fref=ts",
             "storeDescId": "7",
-            "storeId": "3",
+            "storeId": "1",
             "updateDT": "2015-10-08 15:30:13"
         }
     ],
@@ -105,7 +105,7 @@
             "latitude": "25",
             "longitude": "122",
             "memberId": "23",
-            "storeId": "3",
+            "storeId": "1",
             "storeImg": "_files/stores/stores_default.jpg",
             "storeName": "\u5e78\u798f\u6ecb\u5473",
             "town": "343",
