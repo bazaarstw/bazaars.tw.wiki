@@ -1,4 +1,4 @@
-### 取得縣市列表
+### 取得店家列表
 
 `POST /ctrl/Controller.php`
 
@@ -11,7 +11,7 @@
 | pageNumber | integer | |
 | city | string | city id |
 | town | string | town id |
-| storeType | | |
+| storeType | | 無代入則爲不篩選。代入選項：FOODSHOP,SHOP,WEBSHOP(以 "," 分隔) |
 
 
 **Example**
